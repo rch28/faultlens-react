@@ -1,0 +1,27 @@
+# Source files (we ship dist/)
+src/
+public/
+
+# Demo / dev files
+index.html
+components.json
+tailwind.config.ts
+postcss.config.js
+eslint.config.js
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+vite.config.ts
+
+# Dev artifacts
+node_modules/
+.git/
+.gitignore
+*.tgz
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
