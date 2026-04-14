@@ -225,7 +225,7 @@ import { ErrorThemeProvider } from './components/errors';
                 <AlertTriangle className="w-5 h-5 text-white" />
               </div>
               <div>
-                <h1 className="text-lg font-bold text-gray-900">ErrorDetail</h1>
+                <h1 className="text-lg font-bold text-gray-900">Faultlens</h1>
                 <p className="text-[10px] text-gray-400 -mt-0.5 font-medium tracking-wider uppercase">React Component</p>
               </div>
             </div>
@@ -248,7 +248,7 @@ import { ErrorThemeProvider } from './components/errors';
               <a href="#usage" className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 text-sm text-gray-600 hover:text-gray-900 transition-colors">
                 <Code2 className="w-4 h-4" />Usage
               </a>
-              <span className="ml-2 px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200">v2.0.0</span>
+              <span className="ml-2 px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200">v0.1.0</span>
             </div>
           </div>
         </div>
